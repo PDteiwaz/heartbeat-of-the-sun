@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 365">
+<defs>
+  <radialGradient id="sky" cx=".65" cy=".61" r=".79">
+    <stop stop-color="#ffd782"/><stop offset=".37" stop-color="#f75c3d"/>
+    <stop offset=".69" stop-color="#a32b44"/><stop offset="1" stop-color="#321939"/>
+  </radialGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffdd1"/><stop offset="1" stop-color="#ffac40"/></linearGradient>
+  <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#100c22" stop-opacity="0"/><stop offset="1" stop-color="#110d21"/></linearGradient>
+  <pattern id="lamps" width="9" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3.1" fill="#ffedb4"/></pattern>
+  <pattern id="seats" width="24" height="12" patternUnits="userSpaceOnUse">
+    <path d="M0 2h3m6 2h1m9-3h4M5 10h4m6-2h1" stroke="#ff9e67" stroke-width="2"/>
+  </pattern>
+  <filter id="grain"><feTurbulence baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+  <g id="tower">
+    <path d="M22 20v130m10-130v130m-10-12 10-15-10-15 10-15-10-15 10-15-10-15 10-15" stroke="currentColor" stroke-width="3" fill="none"/>
+    <rect x="-3" y="-3" width="60" height="38" rx="2"/>
+    <rect width="54" height="32" fill="url(#lamps)"/>
+  </g>
+  <g id="fans">
+    <path d="M0 57L-4 35 -17 14 -16 10 -12 13 -1 25 4 26 16 5 20 7 13 29 14 55Z"/>
+    <circle cx="4" cy="21" r="5"/>
+    <circle cx="19" cy="5" r="3.6"/>
+    <path d="M15 55l7-21q7-5 13-3l12-9 6-16 4 1-4 21-11 10 2 20Z"/>
+    <circle cx="29" cy="26" r="6"/>
+  </g>
+  <g id="row"><use href="#fans"/><use href="#fans" transform="translate(78 7) scale(-.92 .9)"/><use href="#fans" x="97" y="4"/><use href="#fans" transform="translate(130 -3) scale(1.1)"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h600v365H0z"/>
+<g fill="#ffb55d" opacity=".21">
+  <path d="M387 186 22 0h83zm0 0L188 0h43zm0 0L305 0h26zm0 0L391 0h13zm0 0L479 0h24zm0 0L600 17v34zM387 186 0 63v41z"/>
+</g>
+<g stroke="#ffe79b" fill="none" opacity=".48"><circle cx="380" cy="160" r="125"/><circle cx="380" cy="160" r="130"/><circle cx="380" cy="160" r="152"/></g>
+<circle cx="380" cy="160" r="112" fill="url(#sun)"/>
+<g fill="#fff2ca" opacity=".22"><path d="M53 64 354 207 224 227zM550 86 184 221l155 13zM156 138 283 225l-71-12z"/></g>
+<g color="#301732" fill="currentColor">
+  <use href="#tower" transform="translate(45 38) rotate(13)"/>
+  <use href="#tower" transform="translate(518 77) rotate(-12) scale(.9)"/>
+  <use href="#tower" transform="translate(144 122) rotate(10) scale(.57)"/>
+</g>
+<path d="M0 127Q294 281 600 138v227H0z" fill="#39203c" stroke="#ffa46e" stroke-width="3"/>
+<path d="M0 131Q294 285 600 142v135H0z" fill="url(#seats)" opacity=".8"/>
+<path d="M0 151Q294 305 600 162" fill="none" stroke="#ff9259" stroke-width="5"/>
+<path d="M0 153Q294 307 600 164" fill="none" stroke="#ffec95" stroke-width="2" stroke-dasharray="4 5"/>
+<g stroke="#231331" stroke-width="3"><path d="M90 216l-15-98M501 252l-22-135M410 263l22-99"/></g>
+<path fill="#ba1e31" d="M478 120c-35-11-45 24-99 10 31 18 60 5 27 36 29 4 54-22 82-10z"/>
+<path fill="#ff5739" d="M479 122q-24 2-42 12l31-4 10 13-20 9 28-6z"/>
+<path fill="#ff7354" d="M431 165q21-6 35 8l-4 17q-17-15-35-6zM75 120q36-9 58 11l-10 6 11 9q-29-16-55-4z"/>
+<g fill="#23142d">
+  <use href="#row" x="-19" y="173"/><use href="#row" x="146" y="204"/><use href="#row" x="305" y="211"/><use href="#row" x="471" y="188"/>
+  <path d="M0 211Q300 288 600 210V365H0z"/>
+</g>
+<g fill="#130f25">
+  <use href="#row" transform="translate(11 192) scale(1.6)"/>
+  <use href="#row" transform="translate(214 234) scale(1.5)"/>
+  <use href="#row" transform="translate(584 200) scale(-1.56 1.55)"/>
+  <path d="M0 248Q340 316 600 250v115H0z"/>
+</g>
+<path d="M0 200h600v165H0z" fill="url(#fade)"/>
+<path d="M0 0h600v365H0z" filter="url(#grain)" opacity=".137"/>
+<path d="M9 26l5 3m130 17 5-4m-49 40 4 3m126-19 4 6m-30 57 7 2m-66-37 3-5m395-52 6 4m22 68 6 2m-103-42 3-7M47 154l6-4m214-37 3-6" stroke="#ffd585" stroke-width="3"/>
+</svg>
